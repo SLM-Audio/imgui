@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.24)
+project(imgui VERSION 1.0.0)
+set(CMAKE_CXX_STANDARD 20)
+add_library(imgui STATIC ${CMAKE_CURRENT_SOURCE_DIR}/imgui.cpp)
+target_include_directories(imgui PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
